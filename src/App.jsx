@@ -82,7 +82,6 @@ function Footer() {
         </div>
         <div className="footer__bottom">
           <span>© 2026 AI 201 Course Hub · Faculty of Computers and Information</span>
-          <span>Built with React · front-end only</span>
         </div>
       </div>
     </footer>

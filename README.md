@@ -1,183 +1,173 @@
-# AI 201 — Introduction to Artificial Intelligence
+# AI 201 — منصة مقرر مقدمة في الذكاء الاصطناعي
 
-A complete, **front-end-only** university course website built with **React + Vite**.
-No backend, no database, no login. Everything runs in the browser.
+موقع تعليمي تفاعلي لمقرر جامعي تمهيدي في الذكاء الاصطناعي. يضم ثماني محاضرات، عارض شرائح داخل المتصفح، اختبارات قصيرة مع تفسير للإجابات، وملخصًا لتقدم الطالب. الواجهة باللغة الإنجليزية، بينما يشرح هذا الملف طريقة عمل المشروع وتشغيله.
 
----
+**الموقع المنشور:** [AI 201 Course Hub](https://mohamedabdelhamid6123.github.io/ai-course-hub/)
 
-## What is inside
+## نبذة سريعة
 
-| Area | Detail |
+- **8 محاضرات** في أساسيات الذكاء الاصطناعي، الوكلاء، البحث، تعلم الآلة، الشبكات العصبية، معالجة اللغة، وأخلاقيات الذكاء الاصطناعي.
+- **25 شريحة تفاعلية لكل محاضرة** (200 شريحة إجمالًا)، مع عارض بملء الشاشة وملاحظات ومخططات.
+- **10 أسئلة لكل محاضرة** (80 سؤالًا)، مع تصحيح وشرح للإجابة ومراجعة المحاولة.
+- روابط لقراءات ومقاطع فيديو تعليمية، وملفات عروض PowerPoint قابلة للتنزيل.
+- حفظ المحاولات والتقدم محليًا في المتصفح باستخدام `localStorage`؛ لا يتطلب الموقع حسابًا أو خادمًا خلفيًا.
+
+## التقنيات المستخدمة
+
+| المجال | التقنية |
 |---|---|
-| Lectures | 8 lectures, **25 slides each (200 slides total)** |
-| Quizzes | 10 questions per lecture (80 questions), every answer explained |
-| Slide decks | On-site presenter + downloadable `.pptx` (editable, 25 slides each) |
-| Readings | 3–4 curated articles per lecture, with links |
-| Videos | 2 YouTube lectures per lecture |
-| Progress | Saved in `localStorage`, no login needed |
-| Design | Navy / teal academic theme, fully responsive, print styles |
+| واجهة المستخدم | React 18 وJavaScript/JSX |
+| خادم التطوير والبناء | Vite 5 |
+| التنسيق والتصميم | CSS مخصص، متغيرات CSS، وتصميم متجاوب |
+| الأيقونات والمخططات | SVG مضمّن ومخططات تعليمية معرفة في JavaScript |
+| تخزين التقدم | `localStorage` في متصفح المستخدم |
+| الاستضافة | GitHub Pages |
+| البناء والنشر | GitHub Actions، من خلال `.github/workflows/pages.yml` |
+| مواد المقرر | ملفات PPTX داخل `public/slides/` |
 
-### The eight lectures
+المشروع **واجهة أمامية فقط**: لا توجد قاعدة بيانات أو API أو تسجيل دخول. بيانات التقدم لا تُرسل إلى خادم؛ تبقى في المتصفح الذي أُجري عليه الاختبار.
 
-1. Foundations of Artificial Intelligence
-2. Intelligent Agents
-3. Problem Solving and Search
-4. Machine Learning Fundamentals
-5. Supervised Learning Algorithms
-6. Neural Networks and Deep Learning
-7. Natural Language Processing and Large Language Models
-8. AI Ethics, Bias and Responsible Practice
+## التصميم والهوية البصرية
 
----
+صُمّم الموقع بأسلوب أكاديمي حديث وواضح، يجمع بين واجهة داكنة ذات طابع تقني وأقسام فاتحة تسهّل قراءة المحتوى الطويل.
 
-## File structure
+- **الألوان:** كحلي عميق للخلفيات والعناصر الرئيسية، تركوازي للأزرار وحالات التفاعل، وإنديغو وذهبي كلونين مساعدين. خلفيات المحتوى فاتحة مع نص داكن وتباين واضح.
+- **الخطوط:** `Sora` للعناوين و`Inter` للنصوص، مع خطوط نظام بديلة عند عدم توفر خطوط الويب.
+- **التخطيط:** شريط تنقل ثابت، مساحة افتتاحية كبيرة للمقرر، بطاقات للمحاضرات، ومناطق محتوى مقسمة بعناوين ومسافات واضحة.
+- **الصور والزخارف:** صور تعليمية مرتبطة بموضوعات الذكاء الاصطناعي، ومخططات SVG مخصصة داخل الشرائح.
+- **التجاوب:** تخطيطات مرنة للشاشات الصغيرة والكبيرة، وقائمة تنقل مناسبة للهاتف.
+- **سهولة الاستخدام:** حالات تركيز مرئية للتنقل بلوحة المفاتيح، وعارض شرائح يدعم مفاتيح الأسهم و`Space` و`Page Up` و`Page Down` و`F` و`Esc`.
 
+تُضبط لوحة الألوان والخطوط والمسافات الأساسية في بداية `assets/css/styles.css` عبر متغيرات CSS؛ تعديل هذه المتغيرات هو نقطة البدء عند تغيير الهوية البصرية.
+
+## متطلبات التشغيل
+
+1. تثبيت [Node.js](https://nodejs.org/) — يوصى بالإصدار 20 أو أحدث.
+2. وجود `npm` (يأتي عادةً مع Node.js).
+3. Git مطلوب فقط عند استنساخ المشروع أو إرسال تعديلات إلى GitHub.
+
+## تشغيل المشروع محليًا
+
+افتح Terminal أو PowerShell في مجلد المشروع ونفّذ:
+
+```bash
+npm ci
+npm run dev
 ```
+
+سيعرض Vite رابطًا محليًا، غالبًا `http://localhost:5173`. افتح الرابط في المتصفح. أوقف خادم التطوير بـ`Ctrl+C`.
+
+إذا لم تكن تستخدم ملف القفل أو أردت تثبيتًا عاديًا بدلًا من التثبيت المطابق له، يمكن استخدام `npm install` بدل `npm ci`.
+
+## بناء نسخة الإنتاج ومعاينتها
+
+```bash
+npm run build
+npm run preview
+```
+
+ينشئ أمر البناء ملفات الموقع الجاهزة داخل `dist/`. يعرض `npm run preview` النسخة المبنية محليًا؛ الرابط الافتراضي غالبًا `http://localhost:4173`. لا تعدّل ملفات `dist` يدويًا، لأنها ملفات مولّدة وسيعيد البناء إنشاءها.
+
+الأوامر المعرفة حاليًا في `package.json`:
+
+- `npm run dev` — تشغيل خادم التطوير.
+- `npm run build` — بناء الموقع للإنتاج.
+- `npm run preview` — معاينة بناء الإنتاج محليًا.
+
+## بنية المشروع
+
+```text
 ai-course-hub/
-├── index.html                  # Vite entry (mounts #root)
-├── package.json                # React 18 + Vite 5
-├── vite.config.js
-├── src/
-│   ├── main.jsx                # mounts React, imports the existing CSS + data
-│   ├── App.jsx                 # hash router, topbar, footer, toast, viewer state
-│   ├── lib/
-│   │   ├── icons.jsx           # 24 inline SVG icons
-│   │   ├── store.js            # localStorage progress (same key as v1)
-│   │   └── hooks.js            # useRoute, useProgress, formatters
-│   └── components/
-│       ├── Home.jsx            ├── Lecture.jsx     ├── Results.jsx
-│       ├── Lectures.jsx        ├── Quiz.jsx        ├── Progress.jsx
-│       ├── About.jsx           ├── Viewer.jsx      └── shared.jsx
+├── .build/
+│   └── build_pptx.py         # أداة مساعدة لتوليد عروض PowerPoint
+├── .github/workflows/
+│   └── pages.yml             # بناء ونشر GitHub Pages
 ├── assets/
-│   ├── css/styles.css          # full design system (reused unchanged)
-│   ├── js/
-│   │   ├── diagrams.js         # 20 hand-written inline SVG diagrams
-│   │   ├── data.js             # lectures 1–4 (content, quizzes, resources)
-│   │   ├── data2.js            # lectures 5–8
-│   │   ├── data3.js            # slides 10–25 for lectures 1–4
-│   │   └── data4.js            # slides 10–25 for lectures 5–8
-│   └── img/                    # 5 optimised JPEG illustrations
-├── public/                     # static files served as-is
-│   ├── assets/img/             # images referenced by the data
-│   └── slides/                 # lecture-1.pptx … lecture-8.pptx (25 slides each)
-├── dist/                       # production build (npm run build)
+│   ├── css/styles.css        # نظام التصميم الكامل والتنسيق المتجاوب
+│   ├── img/                  # صور الواجهة والمقرر
+│   └── js/
+│       ├── app.js            # نسخة JavaScript سابقة محفوظة في المشروع
+│       ├── data.js           # بيانات المحاضرات 1–4
+│       ├── data2.js          # بيانات المحاضرات 5–8
+│       ├── data3.js          # شرائح إضافية للمحاضرات 1–4
+│       ├── data4.js          # شرائح إضافية للمحاضرات 5–8
+│       └── diagrams.js       # مخططات SVG التعليمية
+├── public/
+│   ├── assets/img/           # صور تُنسخ كما هي إلى بناء Vite
+│   └── slides/               # عروض PowerPoint القابلة للتنزيل
+├── src/
+│   ├── main.jsx              # نقطة دخول React وتحميل CSS والبيانات
+│   ├── App.jsx               # الغلاف العام والتنقل والفوتر ومسارات الصفحات
+│   ├── components/           # الصفحة الرئيسية والمحاضرات والاختبارات والعارض
+│   └── lib/                  # المسارات والتنسيقات وحفظ التقدم والأيقونات
+├── dist/                     # ناتج البناء (يتجدد عند npm run build)
+├── index.html                # قالب HTML الذي يبدأ منه Vite
+├── package.json              # الاعتماديات وأوامر npm
+├── package-lock.json         # نسخ الاعتماديات المثبتة
+├── vite.config.js            # إعداد Vite ومجلد الإخراج
+├── .gitignore                # تجاهل الاعتماديات والملفات المحلية الحساسة
 └── README.md
 ```
 
----
+ملاحظة: مجلد `assets/js/app.js` محفوظ ضمن ملفات المشروع، لكن نقطة الدخول النشطة للتطبيق الحالي هي `src/main.jsx`، والذي يعرض مكونات React الموجودة في `src/`.
 
-## How it works
+## كيف يعمل التطبيق
 
-**React + Vite.** `src/main.jsx` imports the existing stylesheet and the four
-content files (which attach `window.COURSE`) plus `diagrams.js`. React then
-renders the whole site from that data — the content files were **not rewritten**,
-so the copy, quizzes and diagrams are exactly the ones already reviewed.
+### تحميل البيانات
 
-**Routing.** A small hash router (`useRoute`) handles `#/`, `#/lectures`,
-`#/lecture/:id/:tab`, `#/lecture/:id/quiz/run`, `#/lecture/:id/results`,
-`#/progress`, `#/about`. Hash routing means the build can be hosted on any
-static server, including a sub-folder, with no rewrite rules.
+يستورد `src/main.jsx` نظام CSS وملفات `diagrams.js` و`data.js` إلى `data4.js`، ثم يستورد مكوّن `App.jsx`. ملفات البيانات توسّع كائن المقرر على `window.COURSE`، وتوفر لكل محاضرة العناوين والأهداف والمخطط والمصطلحات والشرائح والأسئلة والقراءات والفيديوهات. الكائن نفسه يغذي صفحات المحاضرات والاختبارات وعارض الشرائح.
 
-**Content model.** Every lecture is one object in `data.js` / `data2.js`
-(extended by `data3.js` / `data4.js`):
+### الصفحات والتنقل
 
-```js
-{
-  id, title, subtitle, duration, level, image, icon, summary,
-  objectives: [ … ],
-  outline:    [ { title, detail } ],
-  keyTerms:   [ { term, def } ],
-  slides:     [ { kicker, title, bullets: […], diagram?, note } ],   // 25
-  quiz:       [ { q, options: [4], answer, explain } ],              // 10
-  articles:   [ { title, source, url, note } ],
-  videos:     [ { title, source, url, note } ]
-}
-```
+يعالج `src/lib/hooks.js` مسارات الموقع عبر عنوان `#`، لذلك لا يحتاج الموقع إلى إعداد rewrite على GitHub Pages. تشمل المسارات الرئيسية:
 
-The same object drives the lecture page, the slide viewer, the quiz and the
-PowerPoint deck — edit once, everything updates.
+- `#/` — الرئيسية.
+- `#/lectures` — قائمة المحاضرات.
+- `#/lecture/1` — صفحة المحاضرة، ويمكن الانتقال إلى تبويبات الشرائح والموارد والاختبار.
+- `#/lecture/1/quiz/run` — تشغيل اختبار المحاضرة.
+- `#/lecture/1/results` — نتيجة الاختبار ومراجعة الإجابات.
+- `#/progress` — ملخص التقدم.
+- `#/about` — معلومات عن المقرر.
 
-**Slide viewer.** Full-screen overlay, 16:9 stage, keyboard navigation
-(`←` `→` `Space` `PageUp` `PageDown`, `F` fullscreen, `Esc` close), thumbnail
-strip, progress bar and a download button for the matching `.pptx`.
+### الاختبارات والتقدم
 
-**Quiz engine.** One question at a time, A–D options, question palette for
-jumping, live timer, previous/next, finish. On submit it computes the score,
-saves the attempt (`ai201.progress.v1`) and opens the results page.
+يحفظ التطبيق نتائج المحاولات في المتصفح عبر `src/lib/store.js` و`localStorage`. تعرض صفحة النتائج الدرجة والإجابات الصحيحة والخاطئة وغير المجابة مع تفسير الإجابات. صفحة التقدم تجمع أفضل نتيجة وعدد المحاولات وتاريخ آخر محاولة لكل محاضرة. حذف التقدم يتم من داخل التطبيق بعد رسالة تأكيد.
 
-**Results & review.** Score ring, correct / incorrect / unanswered counts,
-time taken, best-ever score, then a per-question review: *your answer*, *the
-correct answer*, and *why* — the explanation is always shown, even when you
-were right.
+### عارض الشرائح
 
-**Progress.** Best score, attempt count and last-attempt date per lecture,
-plus a reset button.
+يعرض `src/components/Viewer.jsx` الشرائح في نافذة عرض كبيرة، مع شريط مصغرات ومؤشر تقدم، ويمكن تنزيل ملف PowerPoint المرتبط من ملفات `public/slides/`.
 
----
+## تعديل المحتوى أو التصميم
 
-## Running it
+- **تعديل سؤال أو شرح:** ابحث عن مصفوفة `quiz` في ملف بيانات المحاضرة المناسب (`assets/js/data.js` أو `data2.js`). قيمة `answer` هي فهرس الإجابة الصحيحة بدءًا من الصفر.
+- **تعديل عنوان أو أهداف أو قراءات محاضرة:** عدّل كائن المحاضرة في ملف البيانات الذي يحتويها.
+- **تعديل الشرائح أو ملاحظاتها:** عدّل مصفوفة `slides` في ملف البيانات الموافق؛ الشرائح الإضافية موجودة في `data3.js` و`data4.js`.
+- **تعديل مخطط:** أضف أو حدّث تعريف المخطط في `assets/js/diagrams.js` ثم اربطه ببيانات الشريحة.
+- **تعديل مكوّن أو سلوك صفحة:** راجع المكوّن المناسب في `src/components/`، أو `src/App.jsx` للغلاف ومسارات الصفحات.
+- **تغيير الألوان والخطوط والمسافات:** ابدأ من المتغيرات داخل `:root` في `assets/css/styles.css`.
+- **إضافة صورة أو ملف ثابت:** ضعه في `public/` إذا كان مطلوبًا نسخه كما هو إلى `dist/`، ثم استخدم مساره النسبي في التطبيق.
 
-```bash
-npm install
-npm run dev        # http://localhost:5173
-```
+بعد كل تعديل، شغّل `npm run build` للتأكد من أن Vite قادر على إنشاء نسخة الإنتاج.
 
-Production build:
+## النشر على GitHub Pages
 
-```bash
-npm run build      # → dist/
-npm run preview    # serve dist/ locally
-```
+تم إعداد النشر الآلي في `.github/workflows/pages.yml`. عند دفع commit إلى `main`، ينفّذ GitHub Actions تثبيت الاعتماديات بـ`npm ci`، ثم `npm run build`، ثم ينشر محتويات `dist/`. يمكن أيضًا تشغيله يدويًا من تبويب **Actions** عبر **Deploy to GitHub Pages** ثم **Run workflow** واختيار `main`.
 
-Because `base: './'` is set, `dist/` can be uploaded to any folder on any host
-(S3, GitHub Pages, Netlify, Cloudflare Pages, shared hosting) and it just works.
+إعداد GitHub المطلوب مرة واحدة:
 
----
+1. افتح **Settings → Pages** في المستودع.
+2. في **Build and deployment → Source** اختر **GitHub Actions**.
+3. افتح تبويب **Actions** وتأكد من نجاح تشغيل **Deploy to GitHub Pages**.
 
-## Editing content
+رابط الموقع: <https://mohamedabdelhamid6123.github.io/ai-course-hub/>.
 
-* **Change a question** → edit the `quiz` array in `data.js` / `data2.js`.
-  `answer` is the zero-based index of the correct option.
-* **Add a slide** → append to `slides` in the relevant data file (or in
-  `data3.js` / `data4.js` for the extension slides). Keep `kicker`, `title`,
-  `bullets` and optional `diagram` / `note`.
-* **Add a lecture** → copy a lecture object, give it a new `id`, and it appears
-  everywhere automatically (list, home syllabus, progress page).
-* **Add a diagram** → add a function to `window.DIAGRAMS` in `diagrams.js` and
-  reference its key from a slide's `diagram` field.
-* **Change the palette** → the CSS custom properties at the top of `styles.css`.
+## الخصوصية وحدود المشروع
 
----
+- لا يوجد خادم خلفي أو قاعدة بيانات أو تسجيل دخول.
+- نتائج الاختبارات محفوظة محليًا في المتصفح؛ لا تنتقل تلقائيًا بين الأجهزة أو المتصفحات.
+- الروابط الخارجية للقراءات والفيديوهات تفتح خدماتها الأصلية.
+- لا يوجد حاليًا أمر `test` أو مجموعة اختبارات آلية معرفة في `package.json`؛ التحقق المتاح هو البناء عبر `npm run build` وفحص الصفحات في المتصفح.
 
-## Regenerating the PowerPoint decks
+## الترخيص والمواد
 
-The decks are generated from the same JSON as the site:
-
-```bash
-node -e "global.window={};require('./assets/js/data.js');require('./assets/js/data2.js');
-require('./assets/js/data3.js');require('./assets/js/data4.js');
-require('fs').writeFileSync('/tmp/course.json',JSON.stringify(window.COURSE,null,1))"
-
-python3 .build/build_pptx.py     # writes public/slides/lecture-1.pptx … lecture-8.pptx (25 slides each)
-npm run build
-```
-
-Requires `python-pptx` and `cairosvg` (`pip install python-pptx cairosvg`).
-
----
-
-## Browser support
-
-Chrome, Edge, Firefox and Safari (last two versions). Uses CSS custom
-properties, `backdrop-filter`, the Fullscreen API and `localStorage` — all
-widely supported. No polyfills required.
-
----
-
-## Notes for the client
-
-* Everything is static after `npm run build`: hosting is free on GitHub Pages,
-  Netlify, Cloudflare Pages or any shared host.
-* No student data leaves the browser — progress lives in `localStorage`.
-* The `.pptx` files are fully editable in PowerPoint, Keynote or LibreOffice.
-* All quiz explanations are original text written for this course.
+يحتوي المشروع على الشيفرة والبيانات والصور وعروض المقرر كما وردت في مجلد المشروع. عند إعادة استخدام المشروع أو نشره، تحقّق من حقوق استخدام الصور والمواد التعليمية وروابط المصادر وفقًا لشروط أصحابها.
